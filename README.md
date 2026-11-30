@@ -4,7 +4,7 @@ Tugas akhir Pengolahan Citra Digital, Universitas Gadjah Mada.
 
 Hanafi Khairul Shiddiq, Naila Syakira, Helena Koronka Innarmastia, Gilbard Kinan Nangwaya, Tenno Cahyo Berliantoko
 
-Masukannya satu foto CCTV simpang di Bantul. Program menghitung mobil, motor, bus, dan truk, lalu menghitung berapa persen area jalan yang tertutup kotak kendaraan.
+Inputnya berupa satu foto CCTV simpang di Bantul. Program menghitung mobil, motor, bus, dan truk, lalu menghitung berapa persen area jalan yang tertutup kotak kendaraan.
 
 | Berkas | Isi |
 |---|---|
