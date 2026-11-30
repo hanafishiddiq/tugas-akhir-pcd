@@ -20,6 +20,6 @@ Buka notebook di Google Colab, lalu pilih *Runtime → Run all*. Dataset dan mod
 
 ## Hasil
 
-Pada 76 foto uji, macro-F1 model paper 59,11%. Pada 31 foto uji beracuan lengkap, rata-rata selisih jumlah kendaraan 0,45 per foto dan selisih cakupan 3,32 poin persentase. Notebook melatih ulang model dan menilai keduanya.
+Pada 76 foto uji, macro-F1 model paper 59,11%. Pada 31 foto uji dengan *ground truth* lengkap, rata-rata selisih jumlah kendaraan 0,45 per foto dan selisih cakupan 3,32 poin persentase. Notebook melatih ulang model dan menilai keduanya.
 
 Sumber foto: CCTV Pemerintah Kabupaten Bantul / Diskominfo Bantul, CC BY 4.0 menurut metadata pemutar. Garis area jalan dan kotak kendaraan ditambahkan penulis.
