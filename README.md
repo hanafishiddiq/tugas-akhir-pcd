@@ -9,6 +9,7 @@ Masukannya satu foto CCTV simpang di Bantul. Program menghitung mobil, motor, bu
 | Berkas | Isi |
 |---|---|
 | `paper.docx` | Laporan format IEEE |
+| `paper.pdf` | Laporan yang sama, disusun dengan LaTeX |
 | `analisis_kepadatan_bantul.ipynb` | Notebook: pelatihan, deteksi, evaluasi, dan hasilnya |
 | `dataset/` | 236 foto (99 latih, 61 validasi, 76 uji), foto tambahan, anotasi, dan area jalan |
 | `model/` | Model yang dilaporkan di paper |
