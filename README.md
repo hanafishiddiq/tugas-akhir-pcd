@@ -15,7 +15,7 @@ Masukannya satu foto CCTV simpang di Bantul. Program menghitung mobil, motor, bu
 
 ## Menjalankan
 
-Buka notebook di Google Colab, lalu pilih *Runtime → Run all*. Dataset dan model diambil otomatis dari repositori ini. Pelatihan dan evaluasi penuh memakan waktu sekitar 45 menit di komputer uji kami (6 inti); di Colab bisa lebih lama.
+Buka notebook di Google Colab, lalu pilih *Runtime → Run all*. Dataset dan model diambil otomatis dari repositori ini. Pelatihan dan evaluasi penuh memakan waktu sekitar 2 jam 40 menit di Colab gratis dan 45 menit di komputer uji kami (6 inti). Hasil run Colab sudah tersimpan di notebook.
 
 ## Hasil
 
